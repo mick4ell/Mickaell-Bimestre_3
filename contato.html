@@ -57,47 +57,60 @@
       </div>
     </header>
 
-    <section class="section">
-      <div class="container">
-        <div class="row g-5">
-          <div class="col-lg-7">
-            <form>
-              <div class="mb-3">
-                <label for="nome" class="form-label">Nome</label>
-                <input
-                  type="text"
-                  class="form-control"
-                  id="nome"
-                  placeholder="Seu nome completo"
-                  required
-                />
-              </div>
-
-              <div class="mb-3">
-                <label for="email" class="form-label">E-mail</label>
-                <input
-                  type="email"
-                  class="form-control"
-                  id="email"
-                  placeholder="seuemail@exemplo.com"
-                  required
-                />
-              </div>
-              <div class="mb-4">
-                <label for="mensagem" class="form-label">Mensagem</label>
-                <textarea
-                  class="form-control"
-                  id="mensagem"
-                  rows="6"
-                  placeholder="Escreva sua mensagem aqui..."
-                  required
-                ></textarea>
-              </div>
-            </form>
+<section class="section">
+  <div class="container">
+    <div class="mb-3">
+        <label for="jogo" class="form-label">
+            Qual jogo deseja falar?
+        </label>
+    
+        <select class="form-select bg-dark text-light border-secondary"
+                id="jogo" name="jogo" required>
+            <option value="" selected disabled>Selecione um jogo...</option>
+            <option value="God of War I">God of War I</option>
+            <option value="God of War II">God of War II</option>
+            <option value="God of War III">God of War III</option>
+        </select>
+    </div>
+    
+    <div class="row g-5">
+      <div class="col-lg-7">
+        <form>
+          <div class="mb-3">
+            <label for="nome" class="form-label">Nome</label>
+            <input
+              type="text"
+              class="form-control"
+              id="nome"
+              placeholder="Seu nome completo"
+              required
+            />
           </div>
-          
-          <input class="btn btn-primary" type="submit" value="ENVIAR MENSAGEM">
-    </section>
+
+          <div class="mb-3">
+            <label for="email" class="form-label">E-mail</label>
+            <input
+              type="email"
+              class="form-control"
+              id="email"
+              placeholder="seuemail@exemplo.com"
+              required
+            >
+          </div>
+          <div class="mb-4">
+            <label for="mensagem" class="form-label">Mensagem</label>
+            <textarea
+              class="form-control"
+              id="mensagem"
+              rows="6"
+              placeholder="Escreva sua mensagem aqui..."
+              required
+            ></textarea>
+          </div>
+        </form>
+      </div>
+      <input class="btn btn-primary" type="submit" value="ENVIAR MENSAGEM">
+</section>
 
     <footer>
       <div class="container d-flex flex-wrap justify-content-between gap-2">

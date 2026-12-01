@@ -3,6 +3,16 @@ document.addEventListener("DOMContentLoaded", () => {
     const inputNome = document.getElementById("nome");
     const inputEmail = document.getElementById("email");
     const inputMensagem = document.getElementById("mensagem");
+    
+    document.querySelector("form").addEventListener("submit", function(event) {
+    const jogo = document.getElementById("jogo").value;
+
+    if (jogo === "") {
+        event.preventDefault();
+        alert("Por favor, selecione um jogo!");
+    }
+});
+
 
     btnEnviar.addEventListener("click", (event) => {
         event.preventDefault();
